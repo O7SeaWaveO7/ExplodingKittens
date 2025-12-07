@@ -1,0 +1,48 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net8.0-windows</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <UseWPF>true</UseWPF>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <None Remove="Images\Attack-Torture-Bunnies - Copy.jpg" />
+    <None Remove="Images\Attack-Torture-Bunnies.jpg" />
+    <None Remove="Images\ca-times.brightspotcdn.jpg" />
+    <None Remove="Images\Defuse-Via-Turning-Into-Tuna.jpg" />
+    <None Remove="Images\Exploding-Kitten-Nuclear-Bombs.jpg" />
+    <None Remove="Images\Exploding-Kitten-Science.jpg" />
+    <None Remove="Images\ExplodingKittensOriginalEdition12.jpg" />
+    <None Remove="Images\Favor-Get-Enslaved-by-Party-Squirrels.jpg" />
+    <None Remove="Images\Nope-A-Jackanope-Bounds-into-the-Room.jpg" />
+    <None Remove="Images\See-the-Future-Ask-the-All-Seeing-Goat-Wizard.jpg" />
+    <None Remove="Images\See-the-Future-Deploy-the-Special-Ops-Bunnies.jpg" />
+    <None Remove="Images\Shuffle-A-Plague-of-Bat-Farts.jpg" />
+    <None Remove="Images\Skip-Crab-Walk-with-Some-Crabs.jpg" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Resource Include="Images\ca-times.brightspotcdn.jpg" />
+    <Resource Include="Images\Nope-A-Jackanope-Bounds-into-the-Room.jpg" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Resource Include="Images\Attack-Torture-Bunnies - Copy.jpg" />
+    <Resource Include="Images\ExplodingKittensOriginalEdition12.jpg" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Resource Include="Images\Defuse-Via-Turning-Into-Tuna.jpg" />
+    <Resource Include="Images\Exploding-Kitten-Nuclear-Bombs.jpg" />
+    <Resource Include="Images\Exploding-Kitten-Science.jpg" />
+    <Resource Include="Images\Favor-Get-Enslaved-by-Party-Squirrels.jpg" />
+    <Resource Include="Images\See-the-Future-Ask-the-All-Seeing-Goat-Wizard.jpg" />
+    <Resource Include="Images\See-the-Future-Deploy-the-Special-Ops-Bunnies.jpg" />
+    <Resource Include="Images\Shuffle-A-Plague-of-Bat-Farts.jpg" />
+    <Resource Include="Images\Skip-Crab-Walk-with-Some-Crabs.jpg" />
+  </ItemGroup>
+
+</Project>
